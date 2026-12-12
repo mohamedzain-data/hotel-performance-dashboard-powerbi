@@ -4,8 +4,6 @@ An interactive Power BI dashboard analyzing the performance of a 7-hotel chain (
 
 **Demo video:** [Watch on LinkedIn](https://lnkd.in/p/eu5-8VMB)
 
-![Key Metrics](screenshots/03_kpis.png)
-
 ## Business Questions
 - Which hotels drive revenue, and how do complaints compare once hotel size is considered?
 - How is overtime distributed across hotels and cleaning staff?
@@ -18,8 +16,6 @@ Star schema with three fact tables linked to shared dimensions:
 |---|---|
 | Fact | `fact_hotel_daily`, `hk_performance`, `frontdesk_performance` |
 | Dimension | `dim_property`, `dim_staff`, `Date` |
-
-![Data Model](screenshots/01_data_model.png)
 
 ## Dashboard Pages
 1. **Home**: navigation and overview
